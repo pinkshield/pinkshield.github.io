@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- 옛 주소의 안쪽 주소(예: /code-dungeon/?unit=A1)로 들어오면 새 주소의 같은 자리로 넘깁니다.
+     /portfolio/ 아래는 넘기지 않습니다. 포트폴리오는 개인 계정에 남아 있고, 새 주소에는 없기 때문입니다 -->
+<script>
+(function () {
+  var path = location.pathname;
+  if (/^\/portfolio(\/|$)/i.test(path)) return;
+  location.replace('https://pinkshieldstudio.github.io' + path + location.search + location.hash);
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>PinkShield Studio</title>
+<style>body { margin: 0; padding: 48px 24px; background: #232B3A; color: #F4F5F7; font: 17px/1.8 system-ui, sans-serif; } a { color: inherit; } p { margin: 0 0 8px; }</style>
+</head>
+<body>
+<p>찾는 페이지가 없습니다. PinkShield Studio 주소가 바뀌었습니다: <a href="https://pinkshieldstudio.github.io/">pinkshieldstudio.github.io</a></p>
+<p lang="en">Page not found. PinkShield Studio has moved to <a href="https://pinkshieldstudio.github.io/">pinkshieldstudio.github.io</a></p>
+</body>
+</html>
